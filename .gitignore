@@ -1,0 +1,18 @@
+# Dependências do Node.js (nunca devem ir para o Git)
+node_modules/
+
+# Arquivos de Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos do Postman (ignorados para segurança e organização)
+# Bloqueia qualquer environment ou collection
+*.postman_environment.json
+*.postman_collection.json
+
+# Pasta de Relatórios (não precisamos versionar o histórico de execuções)
+relatorios/
+newman/
+
+# Logs de erro do NPM
+npm-debug.log*
